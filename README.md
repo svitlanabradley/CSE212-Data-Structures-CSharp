@@ -75,7 +75,7 @@ dotnet run
 Example:
 
 ```bash
-cd week-02-stacks-and-queues/assignments
+cd w02-stacks-and-queues/assignments
 dotnet run
 ```
 
@@ -90,7 +90,7 @@ dotnet test
 Example:
 
 ```bash
-cd week-06-trees/assignments
+cd w06-trees/assignments
 dotnet test
 ```
 
